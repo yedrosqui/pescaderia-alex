@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pescadería Alex - Mariscos Frescos en Villahermosa</title>
+    <link rel="stylesheet" href="hoja de estilo/style.css">
+</head>
+<body>
+
+
+    <header>
+        <h1>Pescadería Alex</h1>
+        <p>Del mar a tu mesa</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#menu">Nuestro Menú</a></li>
+            <li><a href="#ubicacion">Ubicación</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+            <li><a href="#promociones">Promociones</a></li>
+        </ul>
+    </nav>
+
+
+
+    <main>
+        <!-- SECCIÓN INICIO -->
+        <section id="inicio">
+            <h2>Bienvenidos a Pescadería Alex</h2>
+            <p>Disfruta de un excelente ambiente familiar y de ricos sabores que cautivan desde el primer bocado.</p>
+            
+            <img src="imagenes/image_6a46ba54.png" alt="Mojarra frita de Pescadería Alex" width="500">
+        </section>
+
+        <!-- SECCIÓN PROMOCIONES DEL DIA -->
+        <section id="promociones">
+            <h2>nuestrtas promociones</h2>
+            <p class="promo-sub">"una vez al año no hace daño"</p>
+            <div class="promociones-contenedor">
+                <article class="tarjeta-promo">
+                    <div class="promo-badge">2x1</div>
+                    <img src="imagenes/miches.jpg" alt="Promoción de bebidas" width="400">
+                    <h3>solo jueves y viernes</h3>
+                    <p>todas las cheladas y micheladas al 2x1</p>
+                </article>
+                <article class="tarjeta-promo">
+                    <div class="promo-badge">Combo</div>
+                    <img src="imagenes/caribe.jpg" alt="bien frias" width="400">
+                    <h3>Combo Familiar</h3>
+                    <p>una cubeta de caribes por un precio inbreible</p>
+                </article>
+            </div>
+
+        <!-- SECCIÓN MENÚ -->
+        <section id="menu">
+            <h2>Nuestras especialidades</h2>
+            <ul>
+                <li>
+                    <img src="imagenes/frito.jpg" alt="Mojarra Frita" width="400">
+                    <strong>Mojarra Frita:</strong> Acompañado de ricos plátanos machos hechos al instante.
+                </li>  
+                <li>
+                    <img src="imagenes/empapelado.jpg" alt="Mojarra Empapelada" width="400">
+                    <strong>Mojarra Empapelada:</strong> preparada con los ingredientes más frescos.
+                </li>      
+                <li>
+                    <img src="imagenes/coctel.jpg" alt="Cóctel de Camarón" width="400">
+                    <strong>Cóctel de Camarón:</strong> un clásico de clásicos pero con el toque que nos caracteriza.
+                </li> 
+                <li>
+                    <img src="imagenes/ceviche.jpg" alt="Ceviche" width="400">
+                    <strong>Ceviches:</strong> con recetas deliciosas para los paladares más exigentes.
+                </li>
+            </ul>
+        </section>
+                <!-- SECCIÓN UBICACIÓN CON MAPA Y ENLACE DIRECTO -->
+        <section id="ubicacion">
+            <h2>Te invitamos a que nos visites en...</h2>
+            <p><strong>Dirección:</strong> Malecón Ing. Leandro Rovirosa Wade #502, Col. La Manga II Etapa, Villahermosa, Tabasco.</p>
+            <p><strong>Horarios:</strong> Lunes a Domingo de 10:00 AM a 6:00 PM.</p>
+            
+            <!-- Enlace directo para abrir en la app de Google Maps o GPS -->    
+                </iframe>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3794.5173200376257!2d-92.91243362584378!3d18.001179984835368!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85edd9fead55d61b%3A0x157cc81c38801fb7!2sPescader%C3%ADa%20Alex!5e0!3m2!1ses-419!2smx!4v1779392294803!5m2!1ses-419!2smx" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+
+                </iframe>
+            </div>
+        </section>
+        
+            <!-- SECCIÓN CONTACTO -->
+        <section id="contacto">
+            <h2>Ponte en contacto con nosotros</h2>
+            <p>¿Tienes dudas o quieres hacer un pedido para llevar? ¡Estamos para servirte!</p>
+            <div class="contacto-contenedor">
+                <div class="contacto-info">
+                    <p><strong>Teléfono:</strong> <a href="tel:9933650533">9933650533</a></p>
+                    <p><strong></strong> Correo:</strong> <a href="mailto:info@pescaderiaalex.com">info@pescaderiaalex.com</a></p>
+                    
+                    <p><strong> WhatsApp:</strong> <a href="https://wa.me" target="_blank">Enviar mensaje directo</a></p>
+                </div>
+
+                <form action="#" method="POST" class="formulario-contacto">
+                    <div class="campo">
+                        <label for="nombre">Nombre:</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo" required>
+                    </div>
+                    <div class="campo">
+                        <label for="email">Correo electrónico:</label>
+                        <input type="email" id="email" name="email" placeholder="ejemplo@correo.com" required>
+                    </div>
+                    <div class="campo">
+                        <label for="mensaje">¿En qué podemos ayudarte?</label>
+                        <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-enviar">Enviar Mensaje</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Pescadería Alex - Villahermosa, Tabasco.</p>
+        <p>Síguenos en <a href="https://www.facebook.com/p/Pescader%C3%ADa-ALEX-100067846112909/" target="_blank">Facebook</a></p> <!-- Logo alineado a la esquina inferior derecha -->
+            <div class="footer-logo">
+                <img src="imagenes/logo_con_slogan-removebg-preview.png" alt="Logo Pescadería Alex">
+            </div>
+        </div>
+    </footer>
+    </footer>
